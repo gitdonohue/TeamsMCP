@@ -4,6 +4,8 @@ Connect your AI assistant—such as **Visual Studio Code**, **GitHub Copilot CLI
 
 TeamsMCP runs a local **Model Context Protocol (MCP)** server on your machine (`127.0.0.1` only) and signs in directly to Microsoft Graph with your Microsoft 365 account. Your messages never pass through a third-party cloud service.
 
+On the Microsoft Store: https://apps.microsoft.com/detail/9P6JQQFQ59D2
+
 ![TeamsMCP application screenshot](docs/screenshot.png)
 
 ---
